@@ -122,7 +122,7 @@ data class JevConfig(
     val judgeModel: String = "jev-latest",
 
     /** 话术槽位。空串 = 不用（与 NONE_LABEL 同语义）。 */
-    val slots: List<String> = listOf("高情商话术", "稳如老狗"),
+    val slots: List<String> = listOf("童锦程", "狗头军师"),
 
     /** 用户自定义话术（名字 = 说明），同名覆盖内置。 */
     val customTones: Map<String, String> = emptyMap(),
@@ -184,7 +184,7 @@ data class JevConfig(
                 judgeBase = o.optString("judgeBase", "https://api.typesafe.ai"),
                 judgeKey = o.optString("judgeKey", ""),
                 judgeModel = o.optString("judgeModel", "jev-latest"),
-                slots = if (slots.isEmpty()) listOf("高情商话术", "稳如老狗") else slots,
+                slots = if (slots.isEmpty()) listOf("童锦程", "狗头军师") else slots,
                 customTones = tones,
             )
         }
